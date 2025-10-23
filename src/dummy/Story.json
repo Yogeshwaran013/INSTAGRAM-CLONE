@@ -1,0 +1,90 @@
+{
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "username": "nature_explorer",
+        "profilePic": "https://randomuser.me/api/portraits/men/35.jpg"
+      },
+      "imageUrl": "/src/public/assets/nature.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "elonmusk",
+        "profilePic": "https://randomuser.me/api/portraits/men/1.jpg"
+      },
+      "imageUrl": "/src/public/assets/elon.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "samantha",
+        "profilePic": "https://randomuser.me/api/portraits/women/22.jpg"
+      },
+      "imageUrl": "/src/public/assets/sam.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "ana_de_armas",
+        "profilePic": "https://randomuser.me/api/portraits/women/45.jpg"
+      },
+      "imageUrl": "/src/public/assets/ana.jpg"
+    }
+  ],
+  "Profile": {
+    "id": 1,
+    "username": "affu",
+    "Profilepic": "/src/public/assets/myprofile.jpg"
+  },
+  "Suggestion": [
+    {
+      "id": "user1",
+      "username": "travel_junkie",
+      "profilePic": "https://randomuser.me/api/portraits/women/50.jpg",
+      "mutualFriends": 5,
+      "isFollowing": false
+    },
+    {
+      "id": "user2",
+      "username": "fitness_guru",
+      "profilePic": "https://randomuser.me/api/portraits/men/10.jpg",
+      "mutualFriends": 2,
+      "isFollowing": false
+    },
+    {
+      "id": "user3",
+      "username": "artlover",
+      "profilePic": "https://randomuser.me/api/portraits/women/32.jpg",
+      "mutualFriends": 8,
+      "isFollowing": false
+    },
+    {
+      "id": "user4",
+      "username": "tech_geek",
+      "profilePic": "https://randomuser.me/api/portraits/men/25.jpg",
+      "mutualFriends": 3,
+      "isFollowing": false
+    },
+    {
+      "id": "user5",
+      "username": "bookworm",
+      "profilePic": "https://randomuser.me/api/portraits/women/12.jpg",
+      "mutualFriends": 1,
+      "isFollowing": false
+    }
+  ],
+  "Followers": [
+    {
+      "id": "user1",
+      "username": "travel_junkie",
+      "profilePic": "https://randomuser.me/api/portraits/women/50.jpg"
+    },
+    {
+      "id": "user2",
+      "username": "fitness_guru",
+      "profilePic": "https://randomuser.me/api/portraits/men/10.jpg"
+    }
+  ]
+}

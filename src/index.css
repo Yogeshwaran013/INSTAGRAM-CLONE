@@ -1,0 +1,164 @@
+.sidebar {
+  margin: 10px;
+  position: fixed;
+
+  display: flex;
+  flex-direction: column;
+  gap: 3rem; /* or 0.5rem, 1em, etc. */
+}
+
+.bottom {
+    margin: 10px;
+  position: fixed;
+  margin-bottom: 3px;
+  bottom: 2rem;
+  display: flex; /* ✅ Needed for flex properties to work */
+  flex-direction: column;
+  gap: 2rem; /* spacing between children */
+}
+.bi{
+    margin-right: 5px;
+}
+.stories{
+  height: 13vh;
+}
+.profileside{
+  display: flex;
+  /* align-items: center; */
+  gap: 10px;
+  
+}
+.profilepic{
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+   border: 1px solid #000000;
+   cursor: pointer;
+   
+}
+
+.post{
+     margin-bottom: 3rem;
+}
+.profilepic:hover {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+  transition: all 0.1s ease;
+}
+.username {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.postpic {
+  display: block;
+  width: 70%;
+  margin-top: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.follow{
+    color: blue;
+    
+}
+
+/* Container for all stories */
+.stories {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  /* overflow-x: auto; */
+  padding: 1rem;
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Each story card */
+.story-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80px;
+  flex-shrink: 0;
+}
+
+/* Profile picture */
+.story-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #ff8501; /* Instagram-style ring */
+  padding: 2px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.story-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Username under the image */
+.story-card h3 {
+  font-size: 0.75rem;
+  text-align: center;
+  margin-top: 0.3rem;
+  color: #333;
+  /* word-break: break-word; */
+}
+.myProfile img{
+   border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+   border: 1px solid #000000;
+   cursor: pointer;
+}
+.myProfile{
+  margin: 3rem;
+  justify-content: center;
+}
+.myProfile h1{
+  margin: 2rem;
+}
+
+.profilechange{
+  display: block;
+  font-size: larger;
+  width: 60%;
+  margin: 2rem;
+}
+.followers-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.follower-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.username {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.follow{
+  cursor: pointer;
+}
+

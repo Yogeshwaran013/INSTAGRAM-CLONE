@@ -1,0 +1,130 @@
+/* Full screen layout */
+.story-view {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Top progress bar (Instagram style) */
+.progress-bar-container {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: white;
+  animation: fillBar 5s linear forwards;
+}
+
+@keyframes fillBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* Story image */
+.story-view img {
+  max-height: 85vh;
+  max-width: 90vw;
+  object-fit: contain;
+  border-radius: 10px;
+  z-index: 1;
+}
+
+/* Username display (top left like Instagram) */
+.story-view h3 {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: white;
+  z-index: 10;
+}
+
+/* Navigation arrows */
+.story-view .bi-arrow-left,
+.story-view .bi-arrow-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2.5rem;
+  color: white;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  padding: 8px;
+  z-index: 10;
+  transition: background-color 0.2s ease;
+}
+
+.story-view .bi-arrow-left:hover,
+.story-view .bi-arrow-right:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.story-view .bi-arrow-left {
+  left: 15px;
+}
+
+.story-view .bi-arrow-right {
+  right: 15px;
+}
+.story-background {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(20px) brightness(0.4);
+  z-index: 0;
+}
+
+/* Container for the progress bar (top) */
+.story-progress {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+/* The actual animated loading bar */
+.story-progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: white;
+  animation: progressBarFill 5s linear forwards;
+  border-radius: 2px;
+}
+
+/* Animation to fill the bar in 5 seconds */
+@keyframes progressBarFill {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}

@@ -1,0 +1,17 @@
+*{
+    font-family:'itim';
+}
+.frontbars{
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+}
+.side{
+    width: 20%;
+}
+.main{
+    width: 50%;
+}
+.right{
+    width: 30%;
+}
